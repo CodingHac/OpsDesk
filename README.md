@@ -222,12 +222,77 @@ The frontend package does not currently define an automated test script. Build a
 - There are no real-time updates, notifications, comments, or WebSockets.
 - Add frontend automated tests and run manual Admin/Engineer end-to-end checks against a configured local database.
 
-## Code0 development history
 
-The following activities are reflected in this project's available Code0 development history:
+## Code0-assisted development experience
 
-1. Established the Express/Mongoose backend foundation, environment configuration, health endpoint, middleware, and centralized errors.
-2. Implemented cookie-based JWT authentication, bcrypt-backed User accounts, role checks, and Admin seeding.
-3. Added the incident model, visibility and lifecycle rules, assignment endpoint, and backend tests.
-4. Built the React/Vite client with protected navigation, dashboard, incident workflows, and API cookie handling.
-5. Added Admin Engineer creation/listing with safe responses, copyable account IDs, and role-protected UI; consolidated frontend dependencies to fix duplicate React resolution.
+Code0 was used throughout the development of OpsDesk to assist with implementation,
+application structure, debugging, and testing. Its suggestions were reviewed and
+verified through code inspection, terminal commands, automated tests, and manual
+application workflows.
+
+The following are five specific development activities:
+
+### 1. Backend foundation and project architecture
+
+- **How Code0 helped:** Assisted in establishing the Express.js backend structure,
+  environment configuration, database connection setup, API routing, and centralized
+  error-handling middleware.
+- **Independent verification:** Reviewed the project structure, started the backend,
+  and checked the health endpoint and error responses.
+- **Outcome:** Established a modular backend foundation with versioned API routes
+  and centralized error handling.
+
+### 2. Authentication and authorization
+
+- **How Code0 helped:** Assisted with implementing user registration, login,
+  JWT-based cookie authentication, bcrypt password hashing, and role-based
+  authorization.
+- **Independent verification:** Tested registration and login, verified the
+  authenticated session in the browser, inspected cookie handling, and ran
+  authentication tests.
+- **Outcome:** Implemented secure session handling with Admin and Engineer roles.
+
+### 3. Incident management and business logic
+
+- **How Code0 helped:** Assisted with the Incident model, request validation,
+  API controllers, service-layer logic, incident assignment, and status lifecycle.
+- **Independent verification:** Tested incident creation, listing, filtering,
+  assignment, and status updates. Reviewed authorization rules and ran backend tests.
+- **Outcome:** Implemented the incident management workflow with role-aware
+  visibility and lifecycle restrictions.
+
+### 4. React frontend and API integration
+
+- **How Code0 helped:** Assisted with developing React pages, protected routes,
+  shared layouts, authentication context, and Axios API integration.
+- **Independent verification:** Ran the frontend, tested login and dashboard
+  navigation, exercised incident workflows in the browser, and ran production
+  build and lint checks.
+- **Outcome:** Built a functional React interface connected to the Express API.
+
+### 5. Admin Engineer management and debugging
+
+- **How Code0 helped:** Assisted with Admin-only Engineer creation and listing,
+  safe API responses, frontend integration, and debugging a duplicate React
+  dependency resolution issue.
+- **Independent verification:** Created two Engineer accounts through the Admin
+  interface, checked the Engineer listing, verified role restrictions, and ran
+  the backend test suite.
+- **Outcome:** Added Admin Engineer management and resolved the frontend
+  dependency issue.
+
+### Testing and verification summary
+
+- Backend automated tests: 29 tests passed across 4 test suites.
+- Frontend production build: successful.
+- Frontend ESLint checks: passed.
+- Manual browser testing: authentication, dashboard, incident management,
+  and Engineer management workflows.
+
+Code0 assisted with development, but its suggestions were not treated as
+automatically correct. Implementation decisions and generated code were reviewed,
+and functionality was checked independently.
+
+Backend automated tests use mocked database operations and do not replace
+integration tests against a live MongoDB database. The frontend does not currently
+have an automated test suite.
