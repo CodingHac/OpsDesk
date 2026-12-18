@@ -201,12 +201,17 @@ The frontend package does not currently define an automated test script. Build a
 
 ## Screenshots
 
-Screenshots can be added under `screenshots/` when available:
+### Admin Dashboard
+![OpsDesk Dashboard](screenshots/dashboard.png)
 
-- Dashboard: add `screenshots/dashboard.png`.
-- Incident list and filters: add `screenshots/incidents.png`.
-- Incident details: add `screenshots/incident-details.png`.
-- Engineer management: add `screenshots/engineer-management.png`.
+### Incident List
+![Incident List](screenshots/incidents.png)
+
+### Incident Details
+![Incident Details](screenshots/incident-details.png)
+
+### Engineer Management
+![Engineer Management](screenshots/engineer-management.png)
 
 ## Known limitations and future improvements
 
